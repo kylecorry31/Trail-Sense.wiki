@@ -1,0 +1,1 @@
+- [Use Cases](https://github.com/kylecorry31/Trail-Sense/wiki/Use-Cases)
