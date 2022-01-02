@@ -2,6 +2,14 @@
 - Be usable when first opened on a trail without an Internet connection
 - Provide features to assist in the following activities: hiking, backpacking, camping, geocaching, wilderness survival
 
+## Flashlight
+- Use as a flashlight
+  - I want to be able to use my phone as a flashlight to light up the trail or see in my tent
+  - I want to be able to use my phone as a reading light for looking at a map at night
+- Signal for help
+  - I want to be able to use my phone to transmit an SOS signal.
+  - I want to be able to use my phone to transmit a strobe signal.
+
 ## QR Code Scanner
 - Share data between devices while offline
   - I want to be able to share a location such as that of a campsite, water source, or trail fork.
@@ -9,3 +17,8 @@
 - Scan QR codes found on trails
   - I want to be able to scan a QR code containing text found on a trail sign or geocache and read it with my phone.
   - I want to be able to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
+
+## Whistle
+- Signal for help
+  - I want to be able to use my phone to transmit an SOS signal.
+  - I want to be able to use my phone to transmit a common whistle code.
