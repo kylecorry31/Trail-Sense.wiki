@@ -10,6 +10,14 @@
   - I want to be able to use my phone to transmit an SOS signal.
   - I want to be able to use my phone to transmit a strobe signal.
 
+## Tides
+-Know when the tide is high or low
+  - I want to know when the tide will be low, so I can know when a trail is passable
+Know the height of the tides
+  - I want to know what the height of the tide is, so I can know when a trail is passable
+- Know when the tide is rising
+  - I want to know when the tide is rising, so I can determine if it is dangerous to try to cross a trail now
+
 ## QR Code Scanner
 - Share data between devices while offline
   - I want to be able to share a location such as that of a campsite, water source, or trail fork.
