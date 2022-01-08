@@ -13,6 +13,7 @@
 ## Tides
 - Know when the tide is high or low
   - I want to know when the tide will be low, so I can know when a trail is passable
+  - I want to estimate when the next low tide will be, given it is currently a high tide and I don't have internet access to retrieve a tide table.
 - Know the height of the tides
   - I want to know what the height of the tide is, so I can know when a trail is passable
 - Know when the tide is rising
