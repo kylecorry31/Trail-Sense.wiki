@@ -2,10 +2,19 @@
 - Be usable when first opened on a trail without an Internet connection
 - Provide features to assist in the following activities: hiking, backpacking, camping, geocaching, wilderness survival
 
+## Astronomy
+- Know when it is going to get dark
+  - I want to know when the sun will set so I don't get caught in the dark.
+  - I want to know when the sun will rise/set so I can plan a trip based on available daylight.
+  - I want to know if I can hike at night using the moon as a light source.
+- Stargazing in the wilderness
+  - I want to know if there is a meteor shower during my trip so I can watch it.
+  - I want to know if there is a lunar eclipse during my trip so I can watch it.
+
 ## Flashlight
 - Use as a flashlight
-  - I want to be able to use my phone as a flashlight to light up the trail or see in my tent
-  - I want to be able to use my phone as a reading light for looking at a map at night
+  - I want to be able to use my phone as a flashlight to light up the trail or see in my tent.
+  - I want to be able to use my phone as a reading light for looking at a map at night.
 - Signal for help
   - I want to be able to use my phone to transmit an SOS signal.
   - I want to be able to use my phone to transmit a strobe signal.
