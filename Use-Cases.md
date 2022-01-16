@@ -27,6 +27,14 @@
   - I want to be able to scan a QR code containing text found on a trail sign or geocache and read it with my phone.
   - I want to be able to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
 
+## Weather
+- Predict inclement weather
+  - I want to know if a storm is moving in/out
+  - I want to know how quickly a storm is moving in/out
+  - I want to know if I should expect precipitation
+  - I want to know how far a thunderstorm is and if it is getting closer to me
+  - I want to know if it will be cold at the top of a peak/mountain
+
 ## Whistle
 - Signal for help
   - I want to be able to use my phone to transmit an SOS signal.
