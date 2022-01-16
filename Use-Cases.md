@@ -11,15 +11,6 @@
   - I want to know if there is a meteor shower during my trip so I can watch it.
   - I want to know if there is a lunar eclipse during my trip so I can watch it.
 
-## Beacons
-- Save locations
-  - I want to save my current location.
-  - I want to save a location by entering its coordinates.
-  - I want to save a location provided by someone else.
-  - I want to save a note to a location.
-- Navigate
-  - I want to navigate to a saved location.
-
 ## Flashlight
 - Use as a flashlight
   - I want to use my phone as a flashlight to light up the trail or see in my tent.
@@ -28,15 +19,34 @@
   - I want to use my phone to transmit an SOS signal.
   - I want to use my phone to transmit a strobe signal.
 
-## Location
+## Navigate (Tools: Navigation, Paths, Offline Maps, Triangulate Location)
+- Navigate somewhere
+  - I want to navigate to a saved location.
+  - I want to know how far away I am from a saved location.
+  - I want to navigate using a bearing.
+  - I want to know how fast I'm hiking to get a better estimate of how long it will take to get somewhere.
+- Retrace my steps
+  - I want to retrace my steps to a specific location while hiking.
+  - I want to retrace my steps to the last place I had a good cell phone signal while hiking.
+- Follow paths
+  - I want to follow a path I created.
+  - I want to follow a path someone else created.
+  - I want to see how difficult the path will be to follow.
+  - I want to see long a path will take to follow.
+- Save locations
+  - I want to save my location.
+  - I want to save a location by entering its coordinates.
+  - I want to save a location provided by someone else.
+  - I want to add a note to a saved location.
 - Know where I am
-  - I want to know my current location in multiple coordinate formats.
-  - I want to see my current altitude.
+  - I want to know my location in multiple coordinate formats.
+  - I want to see my altitude.
+  - I want to know which way I'm facing.
+  - I want to see nearby beacons and paths to better orient myself.
+  - I want to determine where I am even though I don't have a GPS signal.
 - Share where I am
-  - I want to share my current location as a link to a map.
-  - I want to share my current location as plain text.
-
-## Maps
+  - I want to share my location as a link to a map.
+  - I want to share my location as plain text.
 - Digitize a printed map
   - I want to take a picture of a printed map or trail sign and see my location, beacons, and paths on it.
   - I want to take a picture of a printed map or trail sign and measure the distance between two points on it.
@@ -54,16 +64,6 @@
   - I want to know what the height of the tide is, so I can know when a trail is passable.
 - Know when the tide is rising
   - I want to know when the tide is rising, so I can determine if it is dangerous to try to cross a trail now.
-
-## Paths
-- Retrace my steps
-  - I want to retrace my steps to a specific location while hiking.
-  - I want to retrace my steps to the last place I had a good cell phone signal while hiking.
-- Follow paths
-  - I want to follow a path I created.
-  - I want to follow a path someone else created.
-  - I want to see how difficult the path will be to follow.
-  - I want to see long a path will take to follow.
 
 ## QR Code Scanner
 - Share data between devices while offline
