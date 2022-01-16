@@ -21,6 +21,7 @@
 
 ## Navigate
 Tools: Navigation, Paths, Offline Maps, Triangulate Location, Ruler
+
 Activities: Hiking, backpacking, geocaching, wilderness survival
 - Navigate somewhere
   - I want to navigate to a saved location.
