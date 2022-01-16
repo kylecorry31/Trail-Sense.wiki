@@ -19,7 +19,8 @@
   - I want to use my phone to transmit an SOS signal.
   - I want to use my phone to transmit a strobe signal.
 
-## Navigate (Tools: Navigation, Paths, Offline Maps, Triangulate Location)
+## Navigate
+Tools: Navigation, Paths, Offline Maps, Triangulate Location
 - Navigate somewhere
   - I want to navigate to a saved location.
   - I want to know how far away I am from a saved location.
