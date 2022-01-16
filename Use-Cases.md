@@ -36,6 +36,11 @@
   - I want to be able to scan a QR code containing text found on a trail sign or geocache and read it with my phone.
   - I want to be able to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
 
+## Ruler
+- Measure distances on a map
+  - I want to be able to measure a distance on a map using the ratio provided.
+  - I want to be able to measure a distance on a map using the conversion provided.
+
 ## Weather
 - Predict inclement weather
   - I want to know if a storm is moving in/out
