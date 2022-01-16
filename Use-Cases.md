@@ -11,7 +11,7 @@
   - I want to know if there is a meteor shower during my trip so I can watch it.
   - I want to know if there is a lunar eclipse during my trip so I can watch it.
 
-## Beacons / navigation
+## Beacons
 - Save locations
   - I want to save my current location.
   - I want to save a location by entering its coordinates.
