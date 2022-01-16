@@ -19,6 +19,16 @@
   - I want to be able to use my phone to transmit an SOS signal.
   - I want to be able to use my phone to transmit a strobe signal.
 
+## Maps
+- Digitize a printed map
+  - I want to be able to take a picture of a printed map or trail sign and see my location, beacons, and paths on it.
+  - I want to be able to take a picture of a printed map or trail sign and measure the distance between two points on it.
+  - I want to be able to take a picture of a printed map or trail sign and place a beacon at a point on the map.
+- Use a downloaded map image
+  - I want to be able to use a map image/PDF I downloaded and see my location, beacons, and paths on it.
+  - I want to be able to use a map image/PDF I downloaded and measure the distance between two points on it.
+  - I want to be able to use a map image/PDF I downloaded and place a beacon at a point on the map.
+
 ## Tides
 - Know when the tide is high or low
   - I want to know when the tide will be low, so I can know when a trail is passable.
