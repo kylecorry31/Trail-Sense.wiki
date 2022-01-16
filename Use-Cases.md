@@ -28,6 +28,14 @@
   - I want to use my phone to transmit an SOS signal.
   - I want to use my phone to transmit a strobe signal.
 
+## Location
+- Know where I am
+  - I want to know my current location in multiple coordinate formats.
+  - I want to see my current altitude.
+- Share where I am
+  - I want to share my current location as a link to a map.
+  - I want to share my current location as plain text.
+
 ## Maps
 - Digitize a printed map
   - I want to take a picture of a printed map or trail sign and see my location, beacons, and paths on it.
