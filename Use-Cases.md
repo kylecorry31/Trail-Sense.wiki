@@ -11,6 +11,15 @@
   - I want to know if there is a meteor shower during my trip so I can watch it.
   - I want to know if there is a lunar eclipse during my trip so I can watch it.
 
+## Beacons / navigation
+- Save locations
+  - I want to save my current location.
+  - I want to save a location by entering its coordinates.
+  - I want to save a location provided by someone else.
+  - I want to save a note to a location.
+- Navigate
+  - I want to navigate to a saved location.
+
 ## Flashlight
 - Use as a flashlight
   - I want to use my phone as a flashlight to light up the trail or see in my tent.
