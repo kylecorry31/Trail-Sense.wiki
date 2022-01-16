@@ -20,7 +20,7 @@
   - I want to use my phone to transmit a strobe signal.
 
 ## Navigate
-Tools: Navigation, Paths, Offline Maps, Triangulate Location
+Tools: Navigation, Paths, Offline Maps, Triangulate Location, Ruler
 - Navigate somewhere
   - I want to navigate to a saved location.
   - I want to know how far away I am from a saved location.
@@ -48,10 +48,12 @@ Tools: Navigation, Paths, Offline Maps, Triangulate Location
 - Share where I am
   - I want to share my location as a link to a map.
   - I want to share my location as plain text.
-- Digitize a printed map
+- Use a printed map
   - I want to take a picture of a printed map or trail sign and see my location, beacons, and paths on it.
   - I want to take a picture of a printed map or trail sign and measure the distance between two points on it.
   - I want to take a picture of a printed map or trail sign and place a beacon at a point on the map.
+  - I want to measure a distance on a printed map using the ratio provided.
+  - I want to measure a distance on a printed map using the conversion provided.
 - Use a downloaded map image
   - I want to use a map image/PDF I downloaded and see my location, beacons, and paths on it.
   - I want to use a map image/PDF I downloaded and measure the distance between two points on it.
@@ -73,11 +75,6 @@ Tools: Navigation, Paths, Offline Maps, Triangulate Location
 - Scan QR codes found on trails
   - I want to scan a QR code containing text found on a trail sign or geocache and read it with my phone.
   - I want to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
-
-## Ruler
-- Measure distances on a map
-  - I want to measure a distance on a map using the ratio provided.
-  - I want to measure a distance on a map using the conversion provided.
 
 ## Weather
 - Predict inclement weather
