@@ -1,6 +1,6 @@
 # Trail Sense
-- Be usable when first opened on a trail without an Internet connection
-- Provide features to assist in the following activities: hiking, backpacking, camping, geocaching, wilderness survival
+- Be usable when first opened on a trail without an Internet connection.
+- Provide features to assist in the following activities: hiking, backpacking, camping, geocaching, wilderness survival.
 
 ## Astronomy
 - Know when it is going to get dark
@@ -13,21 +13,21 @@
 
 ## Flashlight
 - Use as a flashlight
-  - I want to be able to use my phone as a flashlight to light up the trail or see in my tent.
-  - I want to be able to use my phone as a reading light for looking at a map at night.
+  - I want to use my phone as a flashlight to light up the trail or see in my tent.
+  - I want to use my phone as a reading light for looking at a map at night.
 - Signal for help
-  - I want to be able to use my phone to transmit an SOS signal.
-  - I want to be able to use my phone to transmit a strobe signal.
+  - I want to use my phone to transmit an SOS signal.
+  - I want to use my phone to transmit a strobe signal.
 
 ## Maps
 - Digitize a printed map
-  - I want to be able to take a picture of a printed map or trail sign and see my location, beacons, and paths on it.
-  - I want to be able to take a picture of a printed map or trail sign and measure the distance between two points on it.
-  - I want to be able to take a picture of a printed map or trail sign and place a beacon at a point on the map.
+  - I want to take a picture of a printed map or trail sign and see my location, beacons, and paths on it.
+  - I want to take a picture of a printed map or trail sign and measure the distance between two points on it.
+  - I want to take a picture of a printed map or trail sign and place a beacon at a point on the map.
 - Use a downloaded map image
-  - I want to be able to use a map image/PDF I downloaded and see my location, beacons, and paths on it.
-  - I want to be able to use a map image/PDF I downloaded and measure the distance between two points on it.
-  - I want to be able to use a map image/PDF I downloaded and place a beacon at a point on the map.
+  - I want to use a map image/PDF I downloaded and see my location, beacons, and paths on it.
+  - I want to use a map image/PDF I downloaded and measure the distance between two points on it.
+  - I want to use a map image/PDF I downloaded and place a beacon at a point on the map.
 
 ## Tides
 - Know when the tide is high or low
@@ -38,26 +38,36 @@
 - Know when the tide is rising
   - I want to know when the tide is rising, so I can determine if it is dangerous to try to cross a trail now.
 
+## Paths
+- Retrace my steps
+  - I want to retrace my steps to a specific location while hiking.
+  - I want to retrace my steps to the last place I had a good cell phone signal while hiking.
+- Follow paths
+  - I want to follow a path I created.
+  - I want to follow a path someone else created.
+  - I want to see how difficult the path will be to follow.
+  - I want to see long a path will take to follow.
+
 ## QR Code Scanner
 - Share data between devices while offline
-  - I want to be able to share a location such as that of a campsite, water source, or trail fork.
-  - I want to be able to share a note containing information that might be difficult or error-prone to copy verbally, such as a cabin lock combination, reservation number, hiking plan, or instructions.
+  - I want to share a location such as that of a campsite, water source, or trail fork.
+  - I want to share a note containing information that might be difficult or error-prone to copy verbally, such as a cabin lock combination, reservation number, hiking plan, or instructions.
 - Scan QR codes found on trails
-  - I want to be able to scan a QR code containing text found on a trail sign or geocache and read it with my phone.
-  - I want to be able to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
+  - I want to scan a QR code containing text found on a trail sign or geocache and read it with my phone.
+  - I want to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
 
 ## Ruler
 - Measure distances on a map
-  - I want to be able to measure a distance on a map using the ratio provided.
-  - I want to be able to measure a distance on a map using the conversion provided.
+  - I want to measure a distance on a map using the ratio provided.
+  - I want to measure a distance on a map using the conversion provided.
 
 ## Weather
 - Predict inclement weather
-  - I want to know if a storm is moving in/out
-  - I want to know how quickly a storm is moving in/out
-  - I want to know if I should expect precipitation
-  - I want to know how far a thunderstorm is and if it is getting closer to me
-  - I want to know if it will be cold at the top of a peak/mountain
+  - I want to know if a storm is moving in/out.
+  - I want to know how quickly a storm is moving in/out.
+  - I want to know if I should expect precipitation.
+  - I want to know how far a thunderstorm is and if it is getting closer to me.
+  - I want to know if it will be cold at the top of a peak/mountain.
 
 ## Whistle
 - Signal for help
