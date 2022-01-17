@@ -101,6 +101,10 @@ Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
   - I want to scan a QR code containing text found on a trail sign or geocache and read it with my phone.
   - I want to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
 
+## Water Boil Timer
+- Purify water
+  - I want to know how long I should boil water for
+
 ## Weather
 Tools: Weather, Lightning Strike Distance, Temperature Estimation, Clouds
 - Predict inclement weather
