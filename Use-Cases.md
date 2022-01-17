@@ -37,7 +37,7 @@
   - I want to use my phone to transmit a strobe signal.
 
 ## Navigation
-Tools: Navigation, Beacons, Paths, Maps
+Tools: Navigation, Beacons, Paths, Maps, Triangule Location
 - Navigate somewhere
   - I want to navigate to a saved location.
   - I want to know how far away I am from a saved location.
@@ -53,6 +53,7 @@ Tools: Navigation, Beacons, Paths, Maps
   - I want to see my altitude.
   - I want to know which way I'm facing.
   - I want to see nearby beacons and paths to better orient myself.
+  - I want to determine my location even if I can't get a GPS signal.
 - Share where I am
   - I want to share my location as a link to a map.
   - I want to share my location as plain text.
