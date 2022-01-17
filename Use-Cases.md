@@ -43,6 +43,15 @@ Tools: Battery, Solar Panel Aligner
 - Know the actual time
   - I want to get the actual time so I can fix my phone's time.
 
+## Convert
+- Convert amounts
+  - I want to convert between coordinate formats.
+  - I want to convert a distance on a sign to a unit I'm more familiar with.
+  - I want to convert a temperature on a sign to a unit I'm more familiar with.
+  - I want to convert a volume listed on a backpack, bottle, or backpacking meal to a unit I'm more familiar with.
+  - I want to convert a weight on a pack scale or of an item to a unit I'm more familiar with.
+  - I want to determine what time it will be in a given duration.
+
 ## Flashlight
 - Use as a flashlight
   - I want to use my phone as a flashlight to light up the trail or see in my tent.
@@ -104,6 +113,13 @@ Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
   - I want to know the average pace of my hike
   - I want to know how far I traveled each hour so I can estimate how far I can travel during the rest of the day
 
+## Packing Lists
+- Prepare a pack for my trip
+  - I want to put together a checklist of items to bring on a trip.
+  - I want to bring the same items on my trip as I did on a previous trip.
+  - I want to know how much my pack will weigh.
+  - I want to share a packing list with someone else.
+
 ## Ruler
 - Measure distances on a printed map
   - I want to measure a distance on a printed map using the ratio provided.
@@ -128,7 +144,7 @@ Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
 
 ## Water Boil Timer
 - Purify water
-  - I want to know how long I should boil water for
+  - I want to know how long I should boil water for.
 
 ## Weather
 Tools: Weather, Lightning Strike Distance, Temperature Estimation, Clouds
