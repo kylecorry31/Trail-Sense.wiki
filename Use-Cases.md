@@ -19,23 +19,12 @@
   - I want to use my phone to transmit an SOS signal.
   - I want to use my phone to transmit a strobe signal.
 
-## Navigate
-Tools: Navigation, Paths, Offline Maps, Triangulate Location, Ruler
-
-Activities: Hiking, backpacking, geocaching, wilderness survival
+## Navigation / Beacons / Offline Maps / Paths
 - Navigate somewhere
   - I want to navigate to a saved location.
   - I want to know how far away I am from a saved location.
   - I want to navigate using a bearing.
   - I want to know how fast I'm hiking to get a better estimate of how long it will take to get somewhere.
-- Retrace my steps
-  - I want to retrace my steps to a specific location while hiking.
-  - I want to retrace my steps to the last place I had a good cell phone signal while hiking.
-- Follow paths
-  - I want to follow a path I created.
-  - I want to follow a path someone else created.
-  - I want to see how difficult the path will be to follow.
-  - I want to see long a path will take to follow.
 - Save locations
   - I want to save my location.
   - I want to save a location by entering its coordinates.
@@ -46,20 +35,30 @@ Activities: Hiking, backpacking, geocaching, wilderness survival
   - I want to see my altitude.
   - I want to know which way I'm facing.
   - I want to see nearby beacons and paths to better orient myself.
-  - I want to determine where I am even though I don't have a GPS signal.
 - Share where I am
   - I want to share my location as a link to a map.
   - I want to share my location as plain text.
-- Use a printed map
+- Digitize a printed map
   - I want to take a picture of a printed map or trail sign and see my location, beacons, and paths on it.
   - I want to take a picture of a printed map or trail sign and measure the distance between two points on it.
   - I want to take a picture of a printed map or trail sign and place a beacon at a point on the map.
-  - I want to measure a distance on a printed map using the ratio provided.
-  - I want to measure a distance on a printed map using the conversion provided.
 - Use a downloaded map image
   - I want to use a map image/PDF I downloaded and see my location, beacons, and paths on it.
   - I want to use a map image/PDF I downloaded and measure the distance between two points on it.
   - I want to use a map image/PDF I downloaded and place a beacon at a point on the map.
+- Retrace my steps
+  - I want to retrace my steps to a specific location while hiking.
+  - I want to retrace my steps to the last place I had a good cell phone signal while hiking.
+- Follow paths
+  - I want to follow a path I created.
+  - I want to follow a path someone else created.
+  - I want to see how difficult the path will be to follow.
+  - I want to see long a path will take to follow.
+
+## Ruler
+- Measure distances on a printed map
+  - I want to measure a distance on a printed map using the ratio provided.
+  - I want to measure a distance on a printed map using the conversion provided.
 
 ## Tides
 - Know when the tide is high or low
