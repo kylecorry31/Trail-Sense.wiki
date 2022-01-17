@@ -24,6 +24,10 @@
 - Measure steepness
   - I want to determine how steep a slope is.
 
+## Clock
+- Know the actual time
+  - I want to get the actual time so I can fix my phone's time
+
 ## Flashlight
 - Use as a flashlight
   - I want to use my phone as a flashlight to light up the trail or see in my tent.
