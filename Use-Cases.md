@@ -98,6 +98,12 @@ Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
   - I want to see how difficult the path will be to follow.
   - I want to see long a path will take to follow.
 
+## Odometer
+- Measure distance traveled
+  - I want to know how far I traveled on my hike
+  - I want to know the average pace of my hike
+  - I want to know how far I traveled each hour so I can estimate how far I can travel during the rest of the day
+
 ## Ruler
 - Measure distances on a printed map
   - I want to measure a distance on a printed map using the ratio provided.
