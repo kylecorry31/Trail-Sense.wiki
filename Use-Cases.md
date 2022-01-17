@@ -11,9 +11,24 @@
   - I want to know if there is a meteor shower during my trip so I can watch it.
   - I want to know if there is a lunar eclipse during my trip so I can watch it.
 
+## Battery
+Tools: Battery, Solar Panel Aligner
+- Save power
+  - I want to know how long my phone's battery will last
+  - I want to disable features that are drawing power
+- Charge
+  - I want to know how long my phone will take to charge
+  - I want to align my solar panel for the next couple of hours to charge my devices
+  - I want to align my solar panel at my camp for the day to charge my devices
+
 ## Bubble Level
 - Determine if surfaces are flat
   - I want to determine if the ground is flat for a tent or stove
+
+## Cliff Height
+- Determine the height of a drop
+  - I want to estimate the height of a cliff before descending
+  - I want to determine the height of a recess so I can lower something (ex. filling a water bottle from a recessed stream)
 
 ## Clinometer
 - Determine avalanche risk
@@ -36,7 +51,7 @@
   - I want to use my phone to transmit an SOS signal.
   - I want to use my phone to transmit a strobe signal.
 
-# Light Meter
+## Light Meter
 - Determine flashlight usability
   - I want to know if my flashlight can be used for hiking at night.
   - I want to know if my flashlight can be used for camping.
