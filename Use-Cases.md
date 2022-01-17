@@ -13,12 +13,12 @@
 
 ## Clinometer
 - Determine avalanche risk
-  - I want to estimate the avalanche risk of a slope
+  - I want to estimate the avalanche risk of a slope.
 - Measure height and distance
-  - I want to measure the height of something such as a tree
-  - I want to measure the distance to something
+  - I want to measure the height of something such as a tree.
+  - I want to measure the distance to something.
 - Measure steepness
-  - I want to determine how steep a slope is
+  - I want to determine how steep a slope is.
 
 ## Flashlight
 - Use as a flashlight
