@@ -56,6 +56,10 @@ Tools: Battery, Solar Panel Aligner
   - I want to know if my flashlight can be used for hiking at night.
   - I want to know if my flashlight can be used for camping.
 
+## Metal Detector
+- Find a dropped tool
+  - I want to find a tool that I dropped under leaves or snow
+
 ## Navigation
 Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
 - Navigate somewhere
