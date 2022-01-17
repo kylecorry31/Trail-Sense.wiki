@@ -19,7 +19,8 @@
   - I want to use my phone to transmit an SOS signal.
   - I want to use my phone to transmit a strobe signal.
 
-## Navigation / Beacons / Maps / Paths
+## Navigation
+Tools: Navigation, Beacons, Paths, Maps
 - Navigate somewhere
   - I want to navigate to a saved location.
   - I want to know how far away I am from a saved location.
@@ -78,6 +79,7 @@
   - I want to scan a QR code containing a link found on a trail sign or geocache and open it with my phone.
 
 ## Weather
+Tools: Weather, Lightning Strike Distance, Temperature Estimation, Clouds
 - Predict inclement weather
   - I want to know if a storm is moving in/out.
   - I want to know how quickly a storm is moving in/out.
