@@ -11,6 +11,10 @@
   - I want to know if there is a meteor shower during my trip so I can watch it.
   - I want to know if there is a lunar eclipse during my trip so I can watch it.
 
+## Bubble Level
+- Determine if surfaces are flat
+  - I want to determine if the ground is flat for a tent or stove
+
 ## Clinometer
 - Determine avalanche risk
   - I want to estimate the avalanche risk of a slope.
