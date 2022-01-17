@@ -107,6 +107,11 @@ Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
   - I want to see how difficult the path will be to follow.
   - I want to see long a path will take to follow.
 
+## Notes
+- Record notes
+  - I want to record some information while on the trail.
+  - I want to record and share a trip plan.
+
 ## Odometer
 - Measure distance traveled
   - I want to know how far I traveled on my hike
@@ -157,5 +162,9 @@ Tools: Weather, Lightning Strike Distance, Temperature Estimation, Clouds
 
 ## Whistle
 - Signal for help
-  - I want to be able to use my phone to transmit an SOS signal.
-  - I want to be able to use my phone to transmit a common whistle code.
+  - I want to use my phone to transmit an SOS signal.
+  - I want to use my phone to transmit a common whistle code.
+
+## White Noise
+- Fall asleep
+  - I want to block out noises at night while camping.
