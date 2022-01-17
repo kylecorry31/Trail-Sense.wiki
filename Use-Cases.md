@@ -11,6 +11,15 @@
   - I want to know if there is a meteor shower during my trip so I can watch it.
   - I want to know if there is a lunar eclipse during my trip so I can watch it.
 
+## Clinometer
+- Determine avalanche risk
+  - I want to estimate the avalanche risk of a slope
+- Measure height and distance
+  - I want to measure the height of something such as a tree
+  - I want to measure the distance to something
+- Measure steepness
+  - I want to determine how steep a slope is
+
 ## Flashlight
 - Use as a flashlight
   - I want to use my phone as a flashlight to light up the trail or see in my tent.
