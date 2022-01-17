@@ -26,7 +26,7 @@
 
 ## Clock
 - Know the actual time
-  - I want to get the actual time so I can fix my phone's time
+  - I want to get the actual time so I can fix my phone's time.
 
 ## Flashlight
 - Use as a flashlight
@@ -35,6 +35,11 @@
 - Signal for help
   - I want to use my phone to transmit an SOS signal.
   - I want to use my phone to transmit a strobe signal.
+
+# Light Meter
+- Determine flashlight usability
+  - I want to know if my flashlight can be used for hiking at night.
+  - I want to know if my flashlight can be used for camping.
 
 ## Navigation
 Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
