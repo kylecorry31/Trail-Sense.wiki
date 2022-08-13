@@ -1,6 +1,13 @@
 There is a Diagnostics tool in Trail Sense to detect common issues and offer solutions. You can access it via Trail Sense Settings > Diagnostics.
 
 <details>
+<summary>Translations are missing or incorrect</summary>
+
+Translations for Trail Sense are community sourced through [Weblate](https://hosted.weblate.org/projects/trail-sense/trail-sense-android), and I am unable to verify their accuracy (other than English and a very small amount of Spanish). Please use Weblate to add or fix translations. Alternatively, you can create an issue here / email me at trailsense@protonmail.com to provide the missing or corrected translation - or tell me to remove a translation so it can be re-translated by the community.
+
+</details>
+
+<details>
 <summary>Trail Sense shows a Running in background notification</summary>
 
 * Android 12 requires that apps show a persistent notification when background services are running which access device sensors.
