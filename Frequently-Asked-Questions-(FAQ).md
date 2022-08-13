@@ -59,11 +59,11 @@ You may need to mark Trail Sense as exempt from battery optimizations: [how to m
 <details>
 <summary>Why does Trail Sense think a storm is approaching?</summary>
 
-## Causes
+**Causes**
 1. The pressure is falling rapidly, which is typically a sign of an approaching storm
 2. Your altitude is changing quickly (ex. driving), which appears as a rapid pressure drop
 
-## Possible solutions
+**Possible solutions**
 1. Try adjusting the forecast and storm sensitivity under Weather settings to make it less sensitive to pressure changes
 2. Experiment with the "altitude outlier removal", "altitude smoothing", and "pressure smoothing" settings under the Barometer settings
 3. Disable the weather monitor if you are travelling by car
