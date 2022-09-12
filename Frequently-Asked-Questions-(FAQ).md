@@ -34,6 +34,12 @@ Translations for Trail Sense are community sourced through [Weblate](https://hos
 No - unfortunately I don't have a Mac or iPhone, and wouldn't be able to develop and test an iOS version (at least, there won't be an iOS version from me)
 </details>
 
+<details>
+<summary>Will Wear OS support be added?</summary>
+
+I'm not how difficult it would be to port it to Wear OS (I imagine it would be a significant amount of work/or some features would be left out). But, unfortunately, I do not have a Wear OS device, so it is not feasible for me right now. If I ever get one in the future, I will consider adding support.
+</details>
+
 
 <details>
 <summary>Can I request a new feature?</summary>
