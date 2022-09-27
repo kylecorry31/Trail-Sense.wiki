@@ -1,2 +1,0 @@
-- [Use Cases](https://github.com/kylecorry31/Trail-Sense/wiki/Use-Cases)
-- [FAQ](https://github.com/kylecorry31/Trail-Sense/wiki/Frequently-Asked-Questions-(FAQ))
