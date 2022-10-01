@@ -1,5 +1,8 @@
 # Cloud image classification
 
+## Background
+(Cite sources and describe how clouds can be distinguished from each other)
+
 ## Preprocessing
 Prior to classification, the image is resized to be 400x400 pixels.
 
