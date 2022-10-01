@@ -1,8 +1,5 @@
 # Cloud image classification
 
-## Background
-(Cite sources and describe how clouds can be distinguished from each other)
-
 ## Preprocessing
 Prior to classification, the image is resized to be 400x400 pixels.
 
@@ -26,3 +23,13 @@ NRBR = (red - blue) / (red + blue)
 
 ## Classification
 The features are used to train a logistic regression algorithm using the gradient descent algorithm. This algorithm returns the softmax probability for each class which is shown to the user.
+
+## Sources
+
+[1] World Meteorological Organization. (2017). Classifying clouds. Retrieved from https://public.wmo.int/en/WorldMetDay2017/classifying-clouds
+
+[2] Hall-Beyer, M. (2017, April 4). GLCM Texture: A Tutorial v. 3.0. Retrieved from https://doi.org/10.11575/PRISM/33280
+
+[3] Brynolfsson, P., Nilsson, D., Torheim, T., Asklund, T., Karlsson, C., Trygg, J., Nyholm, T. & Garpenbring, A. (2017, June 22). Haralick texture features from apparent diffusion coefficient (ADC) MRI images depend on imaging and pre-processing parameters. Retrieved from https://doi.org/10.1038/s41598-017-04151-4
+
+[4] Heinle, A., Macke, A. & Srivastav, A. (2010, May 6). Automatic cloud classification of whole sky images. Retrieved from https://doi.org/10.5194/amt-3-557-2010
