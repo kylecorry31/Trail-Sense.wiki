@@ -3,7 +3,7 @@ Steps to make an item groupable
 1. Create interface for the item, implementing IGroupable
 2. Create a group class for the item, implementing the same interface as the item 
 3. Add the parentId to the item's DB entity
-4. Add a DB entity for the groupable class and set up the Dao for it
+4. Add a DB entity for the groupable class and set up the Dao for it and Dao accessors for the item (get/delete in group)
 5. Add accessor methods to the item's repo for group operations - in addition to normal operations, getGroupsWithParent and getItemsWithParent methods are needed
 6. In the feature's service, set up a GroupLoader, GroupCounter, and GroupDeleter
 7. Create a class which inherits from ISearchableGroupLoader
