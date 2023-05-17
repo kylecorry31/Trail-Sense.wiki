@@ -1,1 +1,2 @@
 - [Cloud Image Classification on a Smartphone](https://kylecorry.com/assets/pdfs/cloud_image_classification_on_a_smartphone.pdf)
+- [Sea Level Calibration of Smartphone Barometers](https://kylecorry.com/assets/pdfs/sea_level_calibration_of_smartphone_barometers.pdf)
