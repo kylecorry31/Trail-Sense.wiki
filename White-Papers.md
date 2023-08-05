@@ -1,2 +1,3 @@
 - [Cloud Image Classification on a Smartphone](https://kylecorry.com/research/cloud-classifier/index.html)
 - [Sea Level Calibration of Smartphone Barometers](https://kylecorry.com/assets/pdfs/sea_level_calibration_of_smartphone_barometers.pdf)
+- [Offline Temperature Prediction Using Historical Data](https://kylecorry.com/research/historical-temperature-model/index.html)
