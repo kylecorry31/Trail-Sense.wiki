@@ -1,3 +1,3 @@
 - [Use Cases](https://github.com/kylecorry31/Trail-Sense/wiki/Use-Cases)
 - [FAQ](https://github.com/kylecorry31/Trail-Sense/wiki/Frequently-Asked-Questions-(FAQ))
-- [Technical Blog / Research)(https://kylecorry.com/research/categories/trail-sense/)
+- [Technical Blog / Research](https://kylecorry.com/research/categories/trail-sense/)
