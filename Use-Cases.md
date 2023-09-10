@@ -9,7 +9,10 @@
   - I want to know if I can hike at night using the moon as a light source.
 - Stargazing in the wilderness
   - I want to know if there is a meteor shower during my trip so I can watch it.
-  - I want to know if there is a lunar eclipse during my trip so I can watch it.
+  - I want to know if there is a solar/lunar eclipse during my trip so I can watch it.
+  - I want to know where the sun / moon will be during an eclipse so I can watch it.
+- Celestial navigation
+  - I want to navigate using the position of the sun, moon, or stars so I can save battery on my phone.
 
 ## Battery
 Tools: Battery, Solar Panel Aligner
