@@ -27,7 +27,6 @@ Tools: Battery, Solar Panel Aligner
 
 ## Cliff Height
 - Determine the height of a drop
-  - I want to estimate the height of a cliff before descending
   - I want to determine the height of a recess so I can lower something (ex. filling a water bottle from a recessed stream)
 
 ## Clinometer
