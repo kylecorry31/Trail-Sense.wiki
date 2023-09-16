@@ -5,6 +5,8 @@ There is a Diagnostics tool in Trail Sense to detect common issues and offer sol
 
 Translations for Trail Sense are community sourced through [Weblate](https://hosted.weblate.org/projects/trail-sense/trail-sense-android), and I am unable to verify their accuracy (other than English and a very small amount of Spanish). Please use Weblate to add or fix translations. Alternatively, you can create an issue here / email me at trailsense@protonmail.com to provide the missing or corrected translation - or tell me to remove a translation so it can be re-translated by the community.
 
+Use the following filter on Weblate to see which strings are in need of translation: state:\<translated
+
 </details>
 
 <details>
