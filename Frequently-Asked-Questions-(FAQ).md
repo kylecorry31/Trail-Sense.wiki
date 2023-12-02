@@ -10,22 +10,14 @@ Use the following filter on Weblate to see which strings are in need of translat
 </details>
 
 <details>
-<summary>Trail Sense shows a Running in background notification</summary>
-
-* Android 12 requires that apps show a persistent notification when background services are running which access device sensors.
-* You can disable the "Running in background" notification channel to hide this notification. (https://www.howtogeek.com/715614/what-are-android-notification-channels/)
-* Alternatively, if you make Trail Sense exempt from battery restrictions, the notification will be removed the next time you open Trail Sense. [How to make TS exempt](https://dontkillmyapp.com/)  
-</details>
-
-<details>
 <summary>Trail Sense sends too many notifications</summary>
 
 * All notifications from Trail Sense can be disabled/re-enabled under their respective settings
 * Android requires background processes that access your location or use a sensor to send a notification (ex. Backtrack, weather monitor, and sunset alert). On most supported Android versions, you can disable the "Updates" notification channel to hide these notifications. (https://www.howtogeek.com/715614/what-are-android-notification-channels/)
 * The processes that you may see notifications from frequently are Weather, Sunset Alert, Backtrack, and Pedometer. All of these processes can be disabled in Trail Sense settings.
-  * Weather: Under "Weather" settings in Trail Sense, turn off "Monitor weather" or disable "Show weather notification" and hide the "Updates" notification channel (Android's settings)
-  * Backtrack: Under "Navigation" settings in Trail Sense, turn off "Backtrack" or hide the "Updates" notification channel (Android's settings)
-  * Pedometer: Under "Odometer" settings in Trail Sense, change the source to "GPS" or disable the "Pedometer" notification channel (Android's settings)
+  * Weather: On the Weather tool, turn off Weather Monitor or hide the "Weather Monitor" notification channel (Android's settings)
+  * Backtrack: On the Paths tool, turn off Backtrack or hide the "Backtrack" notification channel (Android's settings)
+  * Pedometer: On the Pedometer tool, turn off the Pedometer or disable the "Pedometer" notification channel (Android's settings)
   * Sunset Alert: Under "Astronomy" settings in Trail Sense, disable Sunset Alerts
 </details>
 
@@ -33,13 +25,13 @@ Use the following filter on Weblate to see which strings are in need of translat
 <details>
 <summary>Will there be an iOS version?</summary>
 
-No - unfortunately I don't have a Mac or iPhone, and wouldn't be able to develop and test an iOS version (at least, there won't be an iOS version from me)
+No - unfortunately I don't have a Mac or iPhone, and wouldn't be able to develop and test an iOS version.
 </details>
 
 <details>
 <summary>Will Wear OS support be added?</summary>
 
-I'm not how difficult it would be to port it to Wear OS (I imagine it would be a significant amount of work/or some features would be left out). But, unfortunately, I do not have a Wear OS device, so it is not feasible for me right now. If I ever get one in the future, I will consider adding support.
+I'm not sure how difficult it would be to port it to Wear OS (I imagine it would be a significant amount of work/or some features would be left out). But, unfortunately, I do not have a Wear OS device, so it is not feasible for me right now. If I ever get one in the future, I will consider adding support.
 </details>
 
 
@@ -67,7 +59,7 @@ In order to predict the weather, your device needs to have a barometer sensor. N
 <details>
 <summary>The pressure graph isn't populating or is very jagged, how can I fix it?</summary>
 
-You may need to mark Trail Sense as exempt from battery optimizations: [how to make TS exempt](https://dontkillmyapp.com/)
+This may indicate that readings are being missed due to battery restrictions. You may need to mark Trail Sense as exempt from battery optimizations: [how to make TS exempt](https://dontkillmyapp.com/)
 
 </details>
 
