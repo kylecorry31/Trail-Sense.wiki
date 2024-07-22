@@ -71,6 +71,10 @@ Tools: Battery, Solar Panel Aligner
 - Find a dropped tool
   - I want to find a tool that I dropped under leaves or snow
 
+## Mirror Camera
+- See your face / eyes
+  - I want to get something (ex. a bug) out of my eye, but don't have a mirror to assist
+
 ## Navigation
 Tools: Navigation, Beacons, Paths, Maps, Triangulate Location
 - Navigate somewhere
