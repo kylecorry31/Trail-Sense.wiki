@@ -1,6 +1,6 @@
 # Trail Sense
 - Be usable when first opened on a trail without an Internet connection.
-- Provide features to assist in the following activities: hiking, backpacking, camping, geocaching, wilderness survival.
+- Provide features to assist in the following activities: hiking, backpacking, camping, geocaching, wilderness survival. Not yet supported, but will gain official support: foraging, fishing, and hunting.
 
 ## Astronomy
 - Know when it is going to get dark
