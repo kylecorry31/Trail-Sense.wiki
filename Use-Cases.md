@@ -14,6 +14,15 @@
 - Celestial navigation
   - I want to navigate using the position of the sun, moon, or stars so I can save battery on my phone.
 
+## Augmented Reality
+- Celestial navigation
+  - I want to navigate using the position of the sun, moon, or stars so I can save battery on my phone.
+- Navigation
+  - I want to identify nearby landmarks using my phone's camera.
+  - I want to see which path is correct using my pnone's camera.
+- Camp setup
+  - I want to know where the sun will be throughout the day  so that it provides the most warmth to my campsite.
+
 ## Battery
 Tools: Battery, Solar Panel Aligner
 - Save power
