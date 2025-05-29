@@ -31,7 +31,7 @@ No - unfortunately I don't have a Mac or iPhone, and wouldn't be able to develop
 <details>
 <summary>Will Wear OS support be added?</summary>
 
-I'm not sure how difficult it would be to port it to Wear OS (I imagine it would be a significant amount of work/or some features would be left out). But, unfortunately, I do not have a Wear OS device, so it is not feasible for me right now. If I ever get one in the future, I will consider adding support.
+I'm not sure how difficult it would be to port it to Wear OS (I imagine it would be a significant amount of work/or some features would be left out). But, unfortunately, I do not have a Wear OS device, so it is not feasible for me right now. If I ever get one in the future, I will consider adding support. Here's an issue to track it with some additional reasons: https://github.com/kylecorry31/Trail-Sense/issues/1467
 </details>
 
 
