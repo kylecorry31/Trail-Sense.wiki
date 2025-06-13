@@ -138,5 +138,5 @@ Unfortunately, Android requires that notifications are present for certain servi
 <details>
 <summary>Why are Trail Sense's notifications grouped on Android 16?</summary>
 
-Unfortunately Google decided that all notifications are grouped on Android 16 and there is no way for Trail Sense to opt-out. Some Android users have found commands to run on their device to disable this behavior for an app. See https://github.com/kylecorry31/Trail-Sense/issues/2992 for details.
+Unfortunately Google decided that all notifications are grouped on Android 16 and there is no way for Trail Sense to opt-out. See https://github.com/kylecorry31/Trail-Sense/issues/2992 for details.
 </details>
