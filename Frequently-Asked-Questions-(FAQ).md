@@ -134,3 +134,9 @@ Please verify your notification settings for Trail Sense by long pressing the Tr
 Unfortunately, Android requires that notifications are present for certain services for at least 5 seconds, there is no way to get around this as it is a system "feature" On newer versions of Android, this problem may be resolved.
 
 </details>
+
+<details>
+<summary>Why are Trail Sense's notifications grouped on Android 16?</summary>
+
+Unfortunately Google decided that all notifications are grouped on Android 16 and there is no way for Trail Sense to opt-out. Some Android users have found commands to run on their device to disable this behavior across all apps. See https://github.com/kylecorry31/Trail-Sense/issues/2992 for details.
+</details>
