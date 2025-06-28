@@ -140,3 +140,9 @@ Unfortunately, Android requires that notifications are present for certain servi
 
 Unfortunately Google decided that all notifications are grouped on Android 16 and there is no way for Trail Sense to opt-out. See https://github.com/kylecorry31/Trail-Sense/issues/2992 for details.
 </details>
+
+<details>
+<summary>Why did Trail Sense 7.0.0's size increase by about 2MB over the previous version?</summary>
+
+Trail Sense now ships with a low-resolution digital elevation model (DEM). This can be used as a replacement or compliment to the barometer or GPS elevation. There are several planned features which make use of this DEM. Shipping a low resolution version with Trail Sense aligns with my goal of having Trail Sense completely usable without the Internet. You can install a higher resolution DEM if you desire.
+</details>
