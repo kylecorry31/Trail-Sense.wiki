@@ -146,3 +146,11 @@ Unfortunately Google decided that all notifications are grouped on Android 16 an
 
 Trail Sense now ships with a low-resolution digital elevation model (DEM). This can be used as a replacement or compliment to the barometer or GPS elevation. There are several planned features which make use of this DEM. Shipping a low resolution version with Trail Sense aligns with my goal of having Trail Sense completely usable without the Internet. You can install a higher resolution DEM if you desire.
 </details>
+
+<details>
+<summary>Does Trail Sense work on custom ROMS?</summary>
+
+Trail Sense should work on most if not all custom ROMs. Due to the nature of custom ROM development, it may not be as stable and support may vary by manufacturer.
+
+GrapheneOS is officially supported and has been confirmed to work well. If you see lag spikes while using the Navigation, Photo Maps, or Map tools you may want to consider disabling the "hardened memory allocator" under the system app info for Trail Sense. I'm looking to improve performance with the hardened memory allocator enabled.  
+</details>
