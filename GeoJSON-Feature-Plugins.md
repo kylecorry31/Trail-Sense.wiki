@@ -1,0 +1,19 @@
+The body of the plugin response must be valid GeoJSON (https://geojson.org/). All geometry types are supported.
+
+Trail Sense will request a region to be loaded. There will be a way to specify that your source does not vary when zoom or pan changes, meaning Trail Sense will not call it under those circumstances (ex. plugin returns GeoJSON for the whole world).
+
+Trail Sense supports the following properties (additional properties can be sent, but are ignored):
+- `name`: The name of the feature. Depending on user settings this may be displayed on the map or when selected.
+- `lineStyle`: The style of the line. TODO: Make this a string
+- `color`: The hexadecimal color of the form `#RRGGBBAA`. TODO: Make this a string
+- `strokeColor`: The hexadecimal color of the form `#RRGGBBAA`. Does not apply to LineStrings.
+- `strokeWeight`: The stroke weight in dp. Does not apply to LineStrings. 
+- `lineThicknessScale`: The scale of the line, where `1.0` is 100% scale. Only applies to LineStrings. TODO: Line thickness instead?
+- `size`: The size of the marker. Only applies to Points.
+- `sizeUnit`: The size unit of the marker. Valid values are `px` (pixels), `dp` (density pixels), or `m` (meters). Only applies to Points.
+- `icon`: The ID of the icon to use. Only applies to Points. TODO: Make this a string
+- `iconSize`: The size of the icon in dp. Only applies to Points.
+- `markerShape`: The shape of the marker. Valid values are `circle` or `none` (only the icon is rendered).
+- `isClickable`: A boolean that indicates if the feature is clickable.
+- `opacity`: The opacity of the feature (between 0 and 255).
+- `useScale`: Whether the feature should be scaled when zooming. TODO: Remove this
