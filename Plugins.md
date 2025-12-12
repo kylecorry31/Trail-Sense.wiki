@@ -21,6 +21,5 @@ Trail Sense supports the following properties (additional properties can be sent
 - `icon` (`string`, default null): The ID of the icon to use. Only applies to Points. TODO: Make this a string
 - `iconSize` (`number`, default `size`): The size of the icon in dp. Only applies to Points.
 - `markerShape` (`string`, default `"circle"` if `icon` is not provided, else `"none"`): The shape of the marker. Valid values are `circle` or `none` (only the icon is rendered).
-- `isClickable` (`boolean`, default `false`): A boolean that indicates if the feature is clickable.
+- `isClickable` (`boolean`, default `false`): A boolean that indicates if the feature should be clickable.
 - `opacity` (`number`, default `255`): The opacity of the feature (between 0 and 255).
-- `useScale` (`boolean`, default `true): Whether the feature should be scaled when zooming. TODO: Remove this
