@@ -23,3 +23,5 @@ Trail Sense supports the following properties (additional properties can be sent
 - `markerShape` (`string`, default `"circle"` if `icon` is not provided, else `"none"`): The shape of the marker. Valid values are `circle` or `none` (only the icon is rendered).
 - `isClickable` (`boolean`, default `false`): A boolean that indicates if the feature should be clickable.
 - `opacity` (`number`, default `255`): The opacity of the feature (between 0 and 255).
+
+Other properties in the future may include `description` and `coordinateProperties` (properties of coordinates in a LineString/Polygon).
