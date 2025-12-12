@@ -23,7 +23,7 @@ Trail Sense supports the following properties (additional properties can be sent
 - `strokeColor` (`string`, default null): The Android compatible ARGB color int of the stroke color. Does not apply to LineStrings.
 - `strokeWeight` (`number`, default TODO, `2.25` for LineStrings): The stroke weight in dp.
 - `size` (`number`, default TODO): The size of the marker in the units of `sizeUnit`. Only applies to Points.
-- `sizeUnit` (`string`, default `"px"`): The size unit of the marker. Only applies to Points. Valid values are:
+- `sizeUnit` (`string`, default `"dp"`): The size unit of the marker. Only applies to Points. Valid values are:
   - `px`: Pixels
   - `dp`: Density pixels
   - `m`: Meters
