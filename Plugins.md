@@ -11,16 +11,28 @@ Trail Sense will request a region to be loaded. There will be a way to specify t
 
 Trail Sense supports the following properties (additional properties can be sent, but are ignored):
 - `name` (`string`, default `null`): The name of the feature. Depending on user settings this may be displayed on the map or when selected.
-- `lineStyle` (`string`, default `"solid"`): The style of the line. TODO: Make this a string
+- `lineStyle` (`string`, default `"solid"`): The style of the line. Valid values are:
+  - `solid`
+  - `dotted`
+  - `arrow`
+  - `dashed`
+  - `square`
+  - `diamond`
+  - `cross`
 - `color` (`number`, default TODO): The Android compatible ARGB color int of the fill/LineString color.
 - `strokeColor` (`string`, default null): The Android compatible ARGB color int of the stroke color. Does not apply to LineStrings.
 - `strokeWeight` (`number`, default TODO): The stroke weight in dp. Does not apply to LineStrings. 
 - `lineThicknessScale` (`number`, default `1`): The scale of the line, where `1.0` is 100% scale. Only applies to LineStrings. TODO: Stroke weight instead?
-- `size` (`number`, default TODO): The size of the marker. Only applies to Points.
-- `sizeUnit` (`string`, default `"px"`): The size unit of the marker. Valid values are `px` (pixels), `dp` (density pixels), or `m` (meters). Only applies to Points.
+- `size` (`number`, default TODO): The size of the marker in the units of `sizeUnit`. Only applies to Points.
+- `sizeUnit` (`string`, default `"px"`): The size unit of the marker. Only applies to Points. Valid values are:
+  - `px`: Pixels
+  - `dp`: Density pixels
+  - `m`: Meters
 - `icon` (`string`, default null): The ID of the icon to use. Only applies to Points. TODO: Make this a string
 - `iconSize` (`number`, default `size`): The size of the icon in dp. Only applies to Points.
-- `markerShape` (`string`, default `"circle"` if `icon` is not provided, else `"none"`): The shape of the marker. Valid values are `circle` or `none` (only the icon is rendered).
+- `markerShape` (`string`, default `"circle"` if `icon` is not provided, else `"none"`): The shape of the marker. Valid values are:
+  - `circle`
+  - `none`: Only the icon is rendered
 - `isClickable` (`boolean`, default `false`): A boolean that indicates if the feature should be clickable.
 - `opacity` (`number`, default `255`): The opacity of the feature (between 0 and 255).
 
