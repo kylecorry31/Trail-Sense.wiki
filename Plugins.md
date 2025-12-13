@@ -4,10 +4,11 @@ NOTE: Plugins are not currently available
 
 # GeoJSON Feature Plugins
 TODO: Details on how to tell Trail Sense about these.
+TODO: Preferences.
 
 The body of the plugin response must be valid GeoJSON (https://geojson.org/). All geometry types are supported.
 
-Trail Sense will request a region to be loaded. There will be a way to specify that your source does not vary when zoom or pan changes, meaning Trail Sense will not call it under those circumstances (ex. plugin returns GeoJSON for the whole world).
+Trail Sense will request a region to be loaded. There will be a way to specify that your source does not vary meaning Trail Sense will only call it once (ex. plugin returns GeoJSON for the whole world). Trail Sense snaps the region to tiles, but will request the entire region when it changes, not just the changed area; you may need to cache.
 
 Trail Sense supports the following properties (additional properties can be sent, but are ignored):
 - `name` (`string`, default `null`): The name of the feature. Depending on user settings this may be displayed on the map or when selected.
@@ -27,7 +28,7 @@ Trail Sense supports the following properties (additional properties can be sent
   - `px`: Pixels
   - `dp`: Density pixels
   - `m`: Meters
-- `icon` (`number`, default null): The ID of the icon to use. Only applies to Points. A full list of icons can be found [here](https://github.com/kylecorry31/Trail-Sense/blob/main/app/src/main/java/com/kylecorry/trail_sense/tools/beacons/domain/BeaconIcon.kt).
+- `icon` (`number`, default null): The ID of the icon to use. Only applies to Points. A full list of icons can be found [here](https://github.com/kylecorry31/Trail-Sense/blob/main/app/src/main/java/com/kylecorry/trail_sense/tools/beacons/domain/BeaconIcon.kt). This may be transitioned over to strings before the official plugin support is released.
 - `iconSize` (`number`, default `size`): The size of the icon in dp. Only applies to Points.
 - `iconColor` (`number`, default black):  The Android compatible ARGB color int of the icon. Only applies to Points.
 - `markerShape` (`string`, default `"circle"` if `icon` is not provided, else `"none"`): The shape of the marker. Valid values are:
