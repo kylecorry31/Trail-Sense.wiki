@@ -4,6 +4,7 @@ NOTE: Plugins are not currently available
 
 # GeoJSON Feature Plugins
 TODO: Details on how to tell Trail Sense about these.
+
 TODO: Preferences.
 
 The body of the plugin response must be valid GeoJSON (https://geojson.org/). All geometry types are supported.
