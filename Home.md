@@ -1,3 +1,4 @@
 - [Use Cases](https://github.com/kylecorry31/Trail-Sense/wiki/Use-Cases)
 - [FAQ](https://github.com/kylecorry31/Trail-Sense/wiki/Frequently-Asked-Questions-(FAQ))
+- [Plugins](https://github.com/kylecorry31/Trail-Sense/wiki/Plugins)
 - [Technical Blog / Research](https://kylecorry.com/research/categories/trail-sense/)
