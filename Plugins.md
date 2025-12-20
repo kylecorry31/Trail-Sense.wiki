@@ -2,4 +2,4 @@ Plugins add features to Trail Sense without requiring Trail Sense to be modified
 
 NOTE: Plugins are not currently available
 
-Additional technical documentation can be found [here](https://github.com/kylecorry31/Trail-Sense/tree/main/documentation/plugins)
+Additional technical documentation can be found [here](https://github.com/kylecorry31/Trail-Sense/tree/main/docs/plugins)
