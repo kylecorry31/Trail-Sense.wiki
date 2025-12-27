@@ -154,3 +154,9 @@ Trail Sense should work on most if not all custom ROMs. Due to the nature of cus
 
 GrapheneOS is officially supported and has been confirmed to work well. If you see lag spikes while using the Navigation, Photo Maps, or Map tools you may want to consider disabling the "hardened memory allocator" under the system app info for Trail Sense. I'm looking to improve performance with the hardened memory allocator enabled.  
 </details>
+
+<details>
+<summary>Why does the sensor quality say "Unknown"?</summary>
+
+Some devices don't report sensor quality (more common with barometer / thermometer) and therefore Trail Sense shows "Unknown" rather than "Poor/Moderate/Good/Unavailable". If you are receiving a value from the sensor and it appears to be sufficiently accurate then you do not need to worry about having "Unknown" there.
+</details>
