@@ -1,6 +1,13 @@
 There is a Diagnostics tool in Trail Sense to detect common issues and offer solutions. You can access it via Trail Sense Settings > Diagnostics.
 
 <details>
+<summary>Should I rely on Trail Sense?</summary>
+
+No. Trail Sense is a tool and you should have appropriate backups (just like any other tool). I'm the only developer and it is a hobby project (that I use), so I may get things wrong or it may have bugs. It is not a substitute for common sense or skills. Besides Trail Sense, your phone could break, run out of battery, or malfunction in some way that makes it unusable - so don't rely on a single device/tool (especially one as complex as a smartphone). 
+
+</details>
+
+<details>
 <summary>Translations are missing or incorrect</summary>
 
 Translations for Trail Sense are community sourced through [Weblate](https://hosted.weblate.org/projects/trail-sense/trail-sense-android), and I am unable to verify their accuracy (other than English and a very small amount of Spanish). Please use Weblate to add or fix translations. Alternatively, you can create an issue here / email me at trailsense@protonmail.com to provide the missing or corrected translation - or tell me to remove a translation so it can be re-translated by the community.
@@ -45,7 +52,7 @@ I'm not sure how difficult it would be to port it to Wear OS (I imagine it would
 <details>
 <summary>When can I expect new releases?</summary>
 
-I try to create a release every month, but don't have a set release schedule. Translations through weblate get bundled into the main releases.
+I try to create a release every month or two, but don't have a set release schedule. Translations through weblate get bundled into the main releases.
 
 </details>
 
