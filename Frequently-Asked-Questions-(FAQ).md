@@ -160,3 +160,11 @@ GrapheneOS is officially supported and has been confirmed to work well. If you s
 
 Some devices don't report sensor quality (more common with barometer / thermometer) and therefore Trail Sense shows "Unknown" rather than "Poor/Moderate/Good/Unavailable". If you are receiving a value from the sensor and it appears to be sufficiently accurate then you do not need to worry about having "Unknown" there.
 </details>
+
+<details>
+<summary>Why aren't maps visible?</summary>
+
+Trail Sense does not include built-in street maps, satellite imagery, or trail data. It does not download maps from the internet (or have internet access). To display a map background, you must import your own image using the Photo Maps tool. If you need live or preloaded street, satellite, or trail maps, use a dedicated mapping application instead.
+
+See the user guides for Map, Photo Maps, Beacons, and Paths for more information.
+</details>
