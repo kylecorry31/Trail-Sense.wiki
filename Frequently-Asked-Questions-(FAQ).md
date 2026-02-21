@@ -8,6 +8,20 @@ No. Trail Sense is a tool and you should have appropriate backups (just like any
 </details>
 
 <details>
+<summary>How can I install Trail Sense?</summary>
+
+There are 3 official sources for Trail Sense:
+- GitHub (releases tab or Obtainium)
+- Google Play Store
+- F-Droid
+
+You can find the links to these in the readme of this repository. GitHub is the preferred source since I have the most control over that and it receives the fastest updates, but all of them are valid.
+
+If you download Trail Sense from somewhere else, then you are on your own and you should be aware that it may not work properly or contain malware.
+
+</details>
+
+<details>
 <summary>Translations are missing or incorrect</summary>
 
 Translations for Trail Sense are community sourced through [Weblate](https://hosted.weblate.org/projects/trail-sense/trail-sense-android), and I am unable to verify their accuracy (other than English and a very small amount of Spanish). Please use Weblate to add or fix translations. Alternatively, you can create an issue here / email me at trailsense@protonmail.com to provide the missing or corrected translation - or tell me to remove a translation so it can be re-translated by the community.
