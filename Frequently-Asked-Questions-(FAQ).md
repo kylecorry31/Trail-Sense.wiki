@@ -131,7 +131,7 @@ The astronomy tool needs to know your location to determine the correct times. P
 <details>
 <summary>How can I report a bug?</summary>
 
-Either create a new issue here or email me at trailsense@protonmail.com. Please include as much information as possible to help me reproduce the issue.
+See https://github.com/kylecorry31/Trail-Sense/blob/main/CONTRIBUTING.md#report-a-bug-or-ask-a-question
 
 </details>
 
