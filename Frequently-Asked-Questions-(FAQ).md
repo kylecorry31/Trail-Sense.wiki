@@ -59,7 +59,7 @@ I'm not sure how difficult it would be to port it to Wear OS (I imagine it would
 <details>
 <summary>Can I request a new feature?</summary>
 
-  Of course! See the [Contributing section](#contributing) for more details - I will consider every feature request, and it will be more likely that your feature gets included if you provide some rational behind how it could benefit TS users in wilderness treks or survival situations. Even if your feature idea is beneficial to only a small percent of users, I may still include it (even if it is in an experimental tab, or unlockable through settings)
+Yes, see https://github.com/kylecorry31/Trail-Sense/blob/main/CONTRIBUTING.md#request-a-feature
 
 </details>
 
