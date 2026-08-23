@@ -183,3 +183,9 @@ Trail Sense does not include built-in street maps, satellite imagery, or trail d
 
 See the user guides for Map, Photo Maps, Beacons, and Paths for more information.
 </details>
+
+<details>
+<summary>Where can I learn how to use Trail Sense?</summary>
+
+See the User Guide tool in app or view it on the web at https://kylecorry.com/Trail-Sense/user-guide/
+</details>
